@@ -100972,20 +100972,20 @@
    }
   },
   "1776411": {
-   "status": "MQL - Action Needed",
+   "status": "Active",
    "baseline": "MQL - Action Needed",
-   "prev": "Active",
-   "changed": "2026-11-18",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-01",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-18",
+   "status_since": "2026-12-01",
    "months": {
     "2026-08": "SQL",
     "2026-09": "SQL",
     "2026-10": "SQL",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Active"
    }
   },
   "1776412": {
