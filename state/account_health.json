@@ -1,7 +1,7 @@
 {
  "_comment": "Account Health snapshot. Written by modules/06_account_health.py; see utils/health_history.py. git history is the archive.",
  "formula_version": 2,
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "accounts": {
   "1770092": {
    "status": "Active",
@@ -19721,20 +19721,20 @@
    }
   },
   "1771266": {
-   "status": "MQL - Action Needed",
+   "status": "Active",
    "baseline": "MQL - Action Needed",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "MQL - Action Needed",
     "2026-09": "MQL - Action Needed",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Active"
    }
   },
   "1771267": {
@@ -22424,20 +22424,20 @@
    }
   },
   "1771428": {
-   "status": "MQL - Action Needed",
+   "status": "Active",
    "baseline": "MQL - Action Needed",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "MQL - Action Needed",
     "2026-09": "MQL - Action Needed",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Active"
    }
   },
   "1771429": {
@@ -32876,20 +32876,20 @@
    }
   },
   "1772050": {
-   "status": "Exhausted",
+   "status": "MQL - Action Needed",
    "baseline": "Exhausted",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "Exhausted",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Exhausted",
     "2026-09": "Exhausted",
     "2026-10": "Exhausted",
     "2026-11": "Exhausted",
-    "2026-12": "Exhausted"
+    "2026-12": "MQL - Action Needed"
    }
   },
   "1772051": {
@@ -63867,20 +63867,20 @@
    }
   },
   "1773903": {
-   "status": "Fresh",
+   "status": "MQL - Action Needed",
    "baseline": "Fresh",
-   "prev": "Active",
-   "changed": "2026-11-14",
-   "count": 0,
+   "prev": "Fresh",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-14",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Fresh",
-    "2026-12": "Fresh"
+    "2026-12": "MQL - Action Needed"
    }
   },
   "1773904": {
@@ -83038,20 +83038,20 @@
    }
   },
   "1775096": {
-   "status": "MQL - Action Needed",
+   "status": "Exhausted",
    "baseline": "MQL - Action Needed",
-   "prev": "Active",
-   "changed": "2026-10-17",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-10-17",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Exhausted"
    }
   },
   "1775097": {
@@ -91675,6 +91675,19 @@
     "2026-11": "Active",
     "2026-12": "Active"
    }
+  },
+  "1775847": {
+   "status": "MQL - Action Needed",
+   "baseline": "MQL - Action Needed",
+   "prev": "",
+   "changed": "",
+   "count": 0,
+   "month": "2026-12",
+   "status_since": "2026-12-03",
+   "months": {
+    "2026-12": "MQL - Action Needed"
+   },
+   "v": 2
   },
   "1775848": {
    "status": "Active",
@@ -100356,20 +100369,20 @@
    }
   },
   "1776373": {
-   "status": "MQL - Action Needed",
+   "status": "Active",
    "baseline": "MQL - Action Needed",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "MQL - Action Needed",
     "2026-09": "MQL - Action Needed",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Active"
    }
   },
   "1776374": {
@@ -107190,20 +107203,20 @@
    }
   },
   "1776793": {
-   "status": "Active",
+   "status": "Exhausted",
    "baseline": "Active",
-   "prev": "Exhausted",
-   "changed": "2026-11-30",
-   "count": 0,
+   "prev": "Active",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-30",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Fresh",
     "2026-11": "Active",
-    "2026-12": "Active"
+    "2026-12": "Exhausted"
    }
   },
   "1776794": {
@@ -115605,20 +115618,20 @@
    }
   },
   "1777298": {
-   "status": "Active",
+   "status": "SQL",
    "baseline": "Active",
-   "prev": "Discovery Call Stage",
-   "changed": "2026-11-18",
-   "count": 0,
+   "prev": "Active",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-18",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "SQL",
     "2026-09": "SQL",
     "2026-10": "Discovery Call Stage",
     "2026-11": "Active",
-    "2026-12": "Active"
+    "2026-12": "SQL"
    }
   },
   "1777299": {
@@ -142834,20 +142847,20 @@
    }
   },
   "1778926": {
-   "status": "MQL - Action Needed",
+   "status": "Active",
    "baseline": "MQL - Action Needed",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "MQL - Action Needed",
     "2026-09": "MQL - Action Needed",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Active"
    }
   },
   "1778927": {
@@ -144330,20 +144343,20 @@
    }
   },
   "1779016": {
-   "status": "MQL - Action Needed",
+   "status": "Active",
    "baseline": "MQL - Action Needed",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "MQL - Action Needed",
     "2026-09": "MQL - Action Needed",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Active"
    }
   },
   "1779017": {
@@ -154746,20 +154759,20 @@
    }
   },
   "1779644": {
-   "status": "Fresh",
+   "status": "Active",
    "baseline": "Fresh",
-   "prev": "Active",
-   "changed": "2026-11-25",
-   "count": 0,
+   "prev": "Fresh",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-25",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Fresh",
-    "2026-12": "Fresh"
+    "2026-12": "Active"
    }
   },
   "1779645": {
@@ -160059,20 +160072,20 @@
    }
   },
   "1779964": {
-   "status": "MQL - Action Needed",
+   "status": "Active",
    "baseline": "MQL - Action Needed",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "MQL - Action Needed",
     "2026-09": "MQL - Action Needed",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Active"
    }
   },
   "1779965": {
@@ -183584,20 +183597,20 @@
    }
   },
   "1781370": {
-   "status": "Active",
+   "status": "Exhausted",
    "baseline": "Active",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "Active",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Active",
-    "2026-12": "Active"
+    "2026-12": "Exhausted"
    }
   },
   "1781371": {
@@ -209836,20 +209849,20 @@
    }
   },
   "1782990": {
-   "status": "Fresh",
+   "status": "Active",
    "baseline": "Fresh",
-   "prev": "Active",
-   "changed": "2026-11-28",
-   "count": 0,
+   "prev": "Fresh",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-28",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Fresh",
-    "2026-12": "Fresh"
+    "2026-12": "Active"
    }
   },
   "1782991": {
@@ -211485,20 +211498,20 @@
    }
   },
   "1783090": {
-   "status": "Fresh",
+   "status": "Active",
    "baseline": "Fresh",
-   "prev": "Active",
-   "changed": "2026-11-28",
-   "count": 0,
+   "prev": "Fresh",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-28",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Fresh",
-    "2026-12": "Fresh"
+    "2026-12": "Active"
    }
   },
   "1783091": {
@@ -212709,20 +212722,20 @@
    }
   },
   "1783191": {
-   "status": "Fresh",
+   "status": "Active",
    "baseline": "Fresh",
-   "prev": "Active",
-   "changed": "2026-11-28",
-   "count": 0,
+   "prev": "Fresh",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-28",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Fresh",
-    "2026-12": "Fresh"
+    "2026-12": "Active"
    }
   },
   "1783192": {
@@ -217719,20 +217732,20 @@
    }
   },
   "1783519": {
-   "status": "Fresh",
+   "status": "Active",
    "baseline": "Fresh",
-   "prev": "Active",
-   "changed": "2026-11-28",
-   "count": 0,
+   "prev": "Fresh",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-28",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Fresh",
-    "2026-12": "Fresh"
+    "2026-12": "Active"
    }
   },
   "1783520": {
@@ -218382,20 +218395,20 @@
    }
   },
   "1783559": {
-   "status": "Active",
+   "status": "Exhausted",
    "baseline": "Active",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "Active",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Active",
-    "2026-12": "Active"
+    "2026-12": "Exhausted"
    }
   },
   "1783560": {
@@ -220470,20 +220483,20 @@
    }
   },
   "1783695": {
-   "status": "Active",
+   "status": "Exhausted",
    "baseline": "Active",
-   "prev": "MQL - Action Needed",
-   "changed": "2026-10-17",
-   "count": 0,
+   "prev": "Active",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-10-17",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "MQL - Action Needed",
     "2026-10": "Active",
     "2026-11": "Active",
-    "2026-12": "Active"
+    "2026-12": "Exhausted"
    }
   },
   "1783698": {
@@ -222487,20 +222500,20 @@
    }
   },
   "1783874": {
-   "status": "Fresh",
+   "status": "Active",
    "baseline": "Fresh",
-   "prev": "Active",
-   "changed": "2026-11-28",
-   "count": 0,
+   "prev": "Fresh",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-11-28",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Fresh",
-    "2026-12": "Fresh"
+    "2026-12": "Active"
    }
   },
   "1783875": {
@@ -227294,20 +227307,20 @@
    }
   },
   "1811777": {
-   "status": "Active",
+   "status": "MQL - Action Needed",
    "baseline": "Active",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "Active",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Active",
-    "2026-12": "Active"
+    "2026-12": "MQL - Action Needed"
    }
   },
   "1811778": {
@@ -228676,6 +228689,19 @@
     "2026-12": "MQL - Action Needed"
    }
   },
+  "1813156": {
+   "status": "Fresh",
+   "baseline": "Fresh",
+   "prev": "",
+   "changed": "",
+   "count": 0,
+   "month": "2026-12",
+   "status_since": "2026-12-03",
+   "months": {
+    "2026-12": "Fresh"
+   },
+   "v": 2
+  },
   "1813164": {
    "status": "Active",
    "baseline": "Active",
@@ -228744,20 +228770,20 @@
    "v": 2
   },
   "1813305": {
-   "status": "Active",
+   "status": "MQL - Action Needed",
    "baseline": "Active",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "Active",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Active",
-    "2026-12": "Active"
+    "2026-12": "MQL - Action Needed"
    }
   },
   "1813336": {
@@ -229968,20 +229994,20 @@
    }
   },
   "1815536": {
-   "status": "Active",
+   "status": "Exhausted",
    "baseline": "Active",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "Active",
+   "changed": "2026-12-03",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-03",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Active",
     "2026-11": "Active",
-    "2026-12": "Active"
+    "2026-12": "Exhausted"
    }
   },
   "1815537": {
