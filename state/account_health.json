@@ -1,7 +1,7 @@
 {
  "_comment": "Account Health snapshot. Written by modules/06_account_health.py; see utils/health_history.py. git history is the archive.",
  "formula_version": 2,
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "accounts": {
   "1770092": {
    "status": "Active",
@@ -120089,20 +120089,20 @@
    }
   },
   "1777565": {
-   "status": "MQL - Action Needed",
+   "status": "Active",
    "baseline": "MQL - Action Needed",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-11",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-11",
    "months": {
     "2026-08": "MQL - Action Needed",
     "2026-09": "MQL - Action Needed",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Active"
    }
   },
   "1777566": {
@@ -145123,20 +145123,20 @@
    }
   },
   "1779063": {
-   "status": "MQL - Action Needed",
+   "status": "Offsite Done",
    "baseline": "MQL - Action Needed",
-   "prev": "",
-   "changed": "",
-   "count": 0,
+   "prev": "MQL - Action Needed",
+   "changed": "2026-12-11",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-08-31",
+   "status_since": "2026-12-11",
    "months": {
     "2026-08": "MQL - Action Needed",
     "2026-09": "MQL - Action Needed",
     "2026-10": "MQL - Action Needed",
     "2026-11": "MQL - Action Needed",
-    "2026-12": "MQL - Action Needed"
+    "2026-12": "Offsite Done"
    }
   },
   "1779064": {
@@ -163829,20 +163829,20 @@
    }
   },
   "1780192": {
-   "status": "Active",
+   "status": "Exhausted",
    "baseline": "Fresh",
-   "prev": "Fresh",
-   "changed": "2026-12-08",
-   "count": 1,
+   "prev": "Active",
+   "changed": "2026-12-11",
+   "count": 2,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-12-08",
+   "status_since": "2026-12-11",
    "months": {
     "2026-08": "Active",
     "2026-09": "Fresh",
     "2026-10": "Fresh",
     "2026-11": "Fresh",
-    "2026-12": "Active"
+    "2026-12": "Exhausted"
    }
   },
   "1780193": {
@@ -239284,6 +239284,19 @@
    "status_since": "2026-12-08",
    "months": {
     "2026-12": "MQL - Action Needed"
+   },
+   "v": 2
+  },
+  "2069706": {
+   "status": "Active",
+   "baseline": "Active",
+   "prev": "",
+   "changed": "",
+   "count": 0,
+   "month": "2026-12",
+   "status_since": "2026-12-11",
+   "months": {
+    "2026-12": "Active"
    },
    "v": 2
   }
