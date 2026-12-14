@@ -140654,20 +140654,20 @@
    }
   },
   "1778795": {
-   "status": "Fresh",
+   "status": "Active",
    "baseline": "Fresh",
-   "prev": "Active",
-   "changed": "2026-10-22",
-   "count": 0,
+   "prev": "Fresh",
+   "changed": "2026-12-14",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-10-22",
+   "status_since": "2026-12-14",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Fresh",
     "2026-11": "Fresh",
-    "2026-12": "Fresh"
+    "2026-12": "Active"
    }
   },
   "1778796": {
@@ -179687,20 +179687,20 @@
    }
   },
   "1781135": {
-   "status": "Active",
+   "status": "Exhausted",
    "baseline": "Fresh",
-   "prev": "Fresh",
-   "changed": "2026-12-11",
-   "count": 1,
+   "prev": "Active",
+   "changed": "2026-12-14",
+   "count": 2,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-12-11",
+   "status_since": "2026-12-14",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Fresh",
     "2026-11": "Fresh",
-    "2026-12": "Active"
+    "2026-12": "Exhausted"
    }
   },
   "1781136": {
@@ -235734,20 +235734,20 @@
    }
   },
   "1908831": {
-   "status": "Offsite Done",
+   "status": "Active",
    "baseline": "Offsite Done",
-   "prev": "Active",
-   "changed": "2026-10-28",
-   "count": 0,
+   "prev": "Offsite Done",
+   "changed": "2026-12-14",
+   "count": 1,
    "month": "2026-12",
    "v": 2,
-   "status_since": "2026-10-28",
+   "status_since": "2026-12-14",
    "months": {
     "2026-08": "Active",
     "2026-09": "Active",
     "2026-10": "Offsite Done",
     "2026-11": "Offsite Done",
-    "2026-12": "Offsite Done"
+    "2026-12": "Active"
    }
   },
   "1908834": {
